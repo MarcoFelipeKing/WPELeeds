@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>WPE Cake Meeting Dispatch: Digital Twins (November 2026)</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', Arial, sans-serif;
+            line-height: 1.6;
+            color: #53525a;
+            margin: 0;
+            padding: 0;
+            background-color: #f4f6f9;
+        }
+        .wrapper {
+            width: 100%;
+            padding: 24px 12px;
+            box-sizing: border-box;
+        }
+        .container {
+            max-width: 620px;
+            margin: 0 auto;
+            background-color: #ffffff;
+            border-radius: 8px;
+            overflow: hidden;
+            border: 1px solid #e4e9ef;
+        }
+        .header {
+            padding: 28px 32px;
+            background: linear-gradient(135deg, #6F8AC6, #77AAD4);
+            color: #ffffff;
+        }
+        .kicker {
+            font-size: 12px;
+            font-weight: 700;
+            letter-spacing: 0.08em;
+            text-transform: uppercase;
+            margin: 0 0 8px 0;
+            color: #eef5fb;
+        }
+        .header h1 {
+            margin: 0 0 8px 0;
+            font-size: 24px;
+            line-height: 1.3;
+        }
+        .header p {
+            margin: 0;
+            font-size: 15px;
+            color: #f4f8fc;
+        }
+        .body-content {
+            padding: 28px 32px;
+        }
+        .body-content p {
+            margin: 0 0 16px 0;
+            font-size: 15px;
+        }
+        h2 {
+            color: #53525a;
+            font-size: 18px;
+            margin: 24px 0 12px 0;
+            border-left: 4px solid #8AC9C1;
+            padding-left: 10px;
+        }
+        .photo-strip {
+            width: 100%;
+            border-collapse: separate;
+            border-spacing: 8px 0;
+            margin: 16px -8px 20px -8px;
+        }
+        .photo-strip td {
+            width: 33.33%;
+            vertical-align: top;
+            text-align: center;
+        }
+        .photo-strip img {
+            width: 100%;
+            height: auto;
+            display: block;
+            border-radius: 6px;
+        }
+        .photo-caption {
+            font-size: 12px;
+            color: #66707a;
+            margin-top: 5px;
+        }
+        .talk-list {
+            margin: 0 0 20px 0;
+            padding: 0;
+            list-style: none;
+        }
+        .talk-list li {
+            margin-bottom: 12px;
+            padding: 12px 14px;
+            background-color: #f7f9fc;
+            border-radius: 6px;
+            font-size: 14.5px;
+        }
+        .talk-list strong {
+            color: #53525a;
+        }
+        .quote-box {
+            margin: 20px 0;
+            padding: 14px 18px;
+            background-color: #f8f6fb;
+            border-left: 4px solid #9F90C5;
+            font-style: italic;
+            font-size: 15px;
+        }
+        .quote-box span {
+            display: block;
+            margin-top: 6px;
+            font-style: normal;
+            font-size: 13px;
+            font-weight: 700;
+            color: #53525a;
+        }
+        .next-box {
+            margin: 24px 0;
+            padding: 18px 20px;
+            background-color: #f1f8f7;
+            border: 1px solid #d5ebe8;
+            border-radius: 6px;
+        }
+        .next-box h2 {
+            margin-top: 0;
+            border-left-color: #6F8AC6;
+        }
+        .next-box ul {
+            margin: 0 0 14px 18px;
+            padding: 0;
+            font-size: 14.5px;
+        }
+        .next-box li {
+            margin-bottom: 8px;
+        }
+        .cta-row {
+            margin: 22px 0 8px 0;
+        }
+        .button {
+            background-color: #6F8AC6;
+            color: #ffffff;
+            padding: 11px 20px;
+            text-decoration: none;
+            border-radius: 5px;
+            font-weight: 700;
+            font-size: 14.5px;
+            display: inline-block;
+            margin-right: 10px;
+            margin-bottom: 8px;
+        }
+        .button-secondary {
+            background-color: #ffffff;
+            color: #6F8AC6;
+            border: 2px solid #6F8AC6;
+            padding: 9px 18px;
+            text-decoration: none;
+            border-radius: 5px;
+            font-weight: 700;
+            font-size: 14.5px;
+            display: inline-block;
+            margin-bottom: 8px;
+        }
+        .signoff {
+            margin-top: 22px;
+            padding-top: 16px;
+            border-top: 1px solid #eeeeee;
+            font-size: 14.5px;
+        }
+        .footer {
+            padding: 18px 32px;
+            background-color: #f7f9fc;
+            text-align: center;
+            font-size: 12.5px;
+            color: #777777;
+            border-top: 1px solid #e4e9ef;
+        }
+        .footer a {
+            color: #6F8AC6;
+            text-decoration: none;
+        }
+        @media only screen and (max-width: 600px) {
+            .header, .body-content, .footer {
+                padding: 20px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="wrapper">
+        <div class="container">
+            <div class="header">
+                <p class="kicker">WPE Cake Meeting Dispatch &middot; November 2026</p>
+                <h1>Four digital twins, one room, and zero buzzword bingo</h1>
+                <p>What happened at our 3 November session, and how to join or co-host in 2027</p>
+            </div>
+
+            <div class="body-content">
+                <p>Hi everyone,</p>
+
+                <p>If "digital twin" makes you brace for a sales pitch, our 3 November Cake Meeting was the antidote. Four researchers took five minutes each (plus real questions from the room and online) to show what happens when a model collides with missing data, tricky chemistry, sudden rainfall, or an occupied room.</p>
+
+                <table class="photo-strip" role="presentation" cellspacing="0" cellpadding="0">
+                    <tr>
+                        <td>
+                            <img src="https://www.wpeleeds.org/images/news-blog/digital-twins/khadija-presenting.jpg" alt="Khadija Al Balushi presenting at the WPE Cake Meeting">
+                            <div class="photo-caption">Khadija Al Balushi</div>
+                        </td>
+                        <td>
+                            <img src="https://www.wpeleeds.org/images/news-blog/digital-twins/jiaxian-presenting.jpg" alt="Jiaxian Li presenting at the WPE Cake Meeting">
+                            <div class="photo-caption">Jiaxian Li</div>
+                        </td>
+                        <td>
+                            <img src="https://www.wpeleeds.org/images/news-blog/digital-twins/amirul-presenting.jpg" alt="Dr Amirul Khan presenting at the hybrid WPE Cake Meeting">
+                            <div class="photo-caption">Dr Amirul Khan</div>
+                        </td>
+                    </tr>
+                </table>
+
+                <h2>Four takes in 60 minutes</h2>
+                <ul class="talk-list">
+                    <li><strong>Motorcycles in Bali, 48-hour police lags, and a 100 Hz phone (I Wayan Arnaya):</strong> Why crash prediction breaks on rare events and 40 to 60% missing records, and how a smartphone-first XGBoost + Dynamic Bayesian Network can work under low- and middle-income country constraints.</li>
+                    <li><strong>Teaching Aspen Plus what Bradford sewage sludge is (Khadija Al Balushi):</strong> Coupling dark fermentation (biohydrogen) with anaerobic digestion (biomethane) meant no off-the-shelf literature data existed, so Khadija headed into the lab with real Esholt WWTP sludge to earn trust in her process model before scaling up.</li>
+                    <li><strong>When the rain outpaces the soil (Jiaxian Li):</strong> A decomposed physics-informed neural operator (PI-DeepONet) predicting rainwater ponding times to within 0.06 to 0.37 minutes across 400 held-out root profiles, helping test which vegetation best delays slope failure.</li>
+                    <li><strong>Compressing a room into modes, and knowing when AI fails (Dr Amirul Khan &amp; Osama):</strong> Using Proper Orthogonal Decomposition and ML surrogates to turn hours of indoor-airflow CFD into seconds, while staying honest about where surrogates break and why live room sensors and microbiology still matter.</li>
+                </ul>
+
+                <div class="quote-box">
+                    "I will be really happy if my model predicts the same thing I've done in the lab. That is the first step, and then we'll see."
+                    <span>Khadija Al Balushi, during Q&amp;A with Dr Claire Grisaffi</span>
+                </div>
+
+                <p>The best part of the hour was watching colleagues from Indoor Air, WASH, BioResources, Geotechnics, and Visiting Industry realise they were wrestling with the exact same calibration and data problems in completely different worlds.</p>
+
+                <div class="cta-row">
+                    <a href="https://www.wpeleeds.org/news-blog/posts/cake-meeting-digital-twins.html" class="button">Read the full blog post</a>
+                    <a href="https://www.wpeleeds.org/cake-meetings.html" class="button-secondary">View 2026–2027 schedule</a>
+                </div>
+
+                <div class="next-box">
+                    <h2>Coming up in 2027 (and how to shape the series)</h2>
+                    <ul>
+                        <li><strong>Monthly Cake Meetings in 2027 (Tuesdays, 12:00 to 13:00, hybrid):</strong> Slots are open from <strong>19 January</strong> (<em>Funders, REF and the spring calls</em>), <strong>2 February</strong> (<em>Social science and water</em>), and <strong>2 March</strong> (<em>LCA and circular economy</em>), through to June (including <strong>WPE All-Hands in Leeds Week, 10–14 May 2027</strong>).</li>
+                        <li><strong>Pick your own format:</strong> Research talks, grant or fellowship clinics, coding/solver skills, career paths, writing sessions, or a non-work Rainbow gathering. Suggested topics are a menu, not an allocation.</li>
+                    </ul>
+                    <p><strong>Want to host or co-host a 2027 session?</strong> Reply to <a href="mailto:m.f.king@leeds.ac.uk">Marco-Felipe King</a> with a month or a topic idea. (House rule: the sign-up sheet turns red if the host volunteers to bring the cake, so rope in a colleague for baking duty.)</p>
+                </div>
+
+                <div class="signoff">
+                    <p>Best wishes,<br>
+                    <strong>Marco &amp; Amirul</strong><br>
+                    Water, Public Health and Environmental Engineering (WPE)</p>
+                </div>
+            </div>
+
+            <div class="footer">
+                <p>Water, Public Health and Environmental Engineering Research Group<br>
+                School of Civil Engineering, University of Leeds, Woodhouse Lane, LS2 9JT</p>
+                <p><a href="https://www.wpeleeds.org">wpeleeds.org</a> &middot; <a href="https://www.wpeleeds.org/cake-meetings.html">Cake Meetings</a> &middot; <a href="mailto:m.f.king@leeds.ac.uk">m.f.king@leeds.ac.uk</a></p>
+            </div>
+        </div>
+    </div>
+</body>
+</html>

@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>What a Digital Twin Actually Looks Like When It Meets Reality - WPE</title>
+    <!-- Font imports -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;500;700&display=swap" rel="stylesheet">
+    <!-- Font Awesome -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/js/all.min.js"></script>
+    <!-- Main Stylesheet -->
+    <link rel="stylesheet" href="../../css/style.css">
+    <!-- News & Blog specific styles -->
+    <link rel="stylesheet" href="../../css/news-blog.css">
+    <!-- Post specific styles -->
+    <link rel="stylesheet" href="../../css/blog-post.css">
+    <!-- Favicon -->
+    <link rel="icon" href="../../images/wpe_favico.ico" type="image/x-icon">
+</head>
+<body>
+    <!-- Header -->
+    <header>
+        <div class="header-container">
+            <div class="logo">
+                <img src="../../images/wpe_logo_colour.png" alt="WPE Logo">
+                <h1>WPE</h1>
+            </div>
+            <nav>
+                <ul>
+                    <li><a href="../../index.html" id="nav-home">Home</a></li>
+                    <li><a href="../../about.html" id="nav-about">About</a></li>
+                    <li><a href="../../research-groups.html" id="nav-research">Research Groups</a></li>
+                    <li><a href="../../people.html" id="nav-people">People</a></li>
+                    <li><a href="../../facilities.html" id="nav-facilities">Facilities</a></li>
+                    <li><a href="../../cake-meetings.html" id="nav-cake">Cake Meetings</a></li>
+                    <li><a href="../../news-blog.html" id="nav-news" class="active">News &amp; Blog</a></li>
+                    <li><a href="../../contact.html" id="nav-contact">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Blog Post Header -->
+    <section class="post-header">
+        <div class="container">
+            <div class="post-meta">
+                <span class="post-category blog">Cake Meeting</span>
+                <span class="post-date">27 November 2026</span>
+            </div>
+            <h1>What a Digital Twin Actually Looks Like When It Meets Reality</h1>
+            <div class="post-author-container">
+                <div class="post-author">
+                    <div class="author-info">
+                        <span class="author-name">WPE Research Group</span>
+                        <span class="author-role">Cake Meeting Dispatch &middot; Session held 3 November 2026 &middot; Chaired by Dr Marco-Felipe King &amp; Dr Amirul Khan</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <article class="post-content">
+        <div class="container">
+            <div class="content-wrapper">
+                <div class="main-content">
+                    <p class="post-intro">"Digital twin" is one of engineering's most overworked phrases. Depending on who is pitching, it can mean a real-time control loop wired to physical sensors, or a glossy 3D render with a dashboard glued to the side. For the opening WPE Cake Meeting of 2026–2027, we put four researchers in a room with cake and five minutes each to test what the phrase holds up against: motorcycles in Bali, sewage sludge from Bradford, rainwater hitting rooted soil, and air moving across an occupied room.</p>
+
+                    <p>What made the hour worth leaving your desk for was not polished slides. It was the places where models broke, where data went missing, and where someone from a completely different corner of the School recognised an equation they use every week.</p>
+
+                    <h2>1. Motorcycles in Bali, 48-hour police lags, and a 100 Hz smartphone</h2>
+                    <p>First-year doctoral researcher <strong>I Wayan Arnaya</strong> opened with a problem most of WPE does not normally see on a whiteboard: urban road crashes. Globally, road traffic injuries claim around a million lives a year and are the leading cause of death among people aged 5 to 20, costing national economies 1 to 3% of GDP. Wayan works with Indonesia's Ministry of Transportation and is building a proactive digital twin for road safety, supervised by Dr Amirul Khan, Prof. Paul Eke, Dr Arash Rabbani, and Prof. Oliver Carsten.</p>
+                    <p>His sharpest point was why standard machine learning fails here. Crash prediction runs straight into three walls: the <strong>rarity problem</strong> (fatal crashes happen too infrequently at any single junction to train a reliable observational model), the <strong>completeness problem</strong> (Indonesia's Road Safety Management System loses 40 to 60% of critical fields such as vehicle condition and exact severity), and the <strong>temporal lag problem</strong> (by the time a police report is geocoded 48 hours later, the rain, traffic, and road state that caused the crash have vanished).</p>
+                    <p>Because low- and middle-income cities rarely have dense roadside sensor grids, Wayan's five-layer architecture is built around what people already carry: 100 Hz smartphone inertial sensors from volunteer pilot riders, paired with OpenStreetMap geometry, weather APIs, and traffic cameras, feeding a hybrid <strong>XGBoost and Dynamic Bayesian Network</strong> over 4G/5G to run real-time "what-if" risk analysis.</p>
+                    <p>The questions came immediately from across the group. <strong>Dr Douglas Booker</strong> (Indoor Air) asked where the proposed rider and authority interventions originated (Wayan's own Ministry experience). Joining online, <strong>Dr Claire Grisaffi</strong> (Sanitation and WASH) pressed on low-income data constraints and how to access phone telemetry ethically, prompting a discussion on opt-in pilot cohorts of 15 to 100 riders rather than mass data harvesting. <strong>Prof. Paul Eke</strong> (Royal Academy of Engineering Visiting Professor) probed the transfer gap between UK testbed data from London and Bali's motorcycle-dominated streets, while <strong>Dr Marco-Felipe King</strong> spotted Bayesian calibration as a direct bridge to his own microbial exposure modelling.</p>
+
+                    <h2>2. Teaching a process simulator what Bradford sewage sludge is</h2>
+                    <p>If digital twins sound effortless in grant applications, second-year PhD researcher <strong>Khadija Al Balushi</strong> (supervised by Dr Amirul Khan, Prof. Miller Alonso Camargo-Valero, Prof. Paul Eke, and Dr Arash Rabbani) gave the room a healthy dose of reality. Wastewater treatment plants already use anaerobic digestion (AD) to turn sewage sludge into methane-rich biogas, but conventional AD is carbon intensive and does not recover hydrogen separately. Khadija is asking whether retrofitting an upstream <strong>dark fermentation (DF)</strong> stage can harvest biohydrogen first while preserving downstream methane yield, and whether the retrofit pays off once energy, cost (techno-economic assessment), and environmental impact (life-cycle assessment) are counted.</p>
+                    <p>She began in <strong>Aspen Plus</strong> using thesis data from an earlier Leeds doctoral study. Almost immediately, she hit two walls. First, a process simulator has no built-in button for "sewage sludge": she had to define its chemical composition and molar weight from scratch using the Buswell equation, volatile fatty acid pathways, and Monod kinetics. Second, published studies tested dark fermentation and anaerobic digestion separately, not as a coupled retrofit, and sludge characteristics vary sharply from plant to plant.</p>
+
+                    <div class="post-image">
+                        <img src="../../images/news-blog/digital-twins/khadija-presenting.jpg" alt="Khadija Al Balushi presenting her Digital Twin framework for sewage sludge biohydrogen and biomethane recovery during the WPE Cake Meeting in the School of Civil Engineering" loading="lazy">
+                        <p class="image-caption">Khadija Al Balushi presenting her coupled dark-fermentation and anaerobic digestion framework, linking Aspen Plus and Aspen Dynamics modelling to bench-scale experiments using sludge from Esholt Wastewater Treatment Works in Bradford.</p>
+                    </div>
+
+                    <p>Rather than trust an unvalidated simulation, Khadija added an experimental programme after her transfer, collecting hydrolysed sludge and digestate from <strong>Esholt Wastewater Treatment Works in Bradford</strong> to run bench-scale dark fermentation bottles and automated methane-potential tests. Next, she will feed the dark-fermentation intermediates into anaerobic digestion, move her models from steady state to <strong>Aspen Dynamics</strong>, and bring in machine learning to search for optimal operating conditions without having to live in the laboratory forever.</p>
+
+                    <div class="quote-block">
+                        <p>"I will be really happy if my model predicts the same thing I've done in the lab. That is the first step, and then we'll see."</p>
+                        <cite>Khadija Al Balushi, answering Dr Claire Grisaffi on how far she would push her model's predictions</cite>
+                    </div>
+
+                    <p>When someone in the room noted that her five-minute talk made it look smooth and asked where it had actually been hard, Khadija did not sugar-coat it: every stage brought a bottleneck, from chemistry to kinetics to moving into dynamic simulation. That kind of candour is exactly what an internal group seminar is for.</p>
+
+                    <h2>3. When the rain outpaces the soil</h2>
+                    <p>Second-year PhD researcher <strong>Jiaxian Li</strong> (supervised by Dr Xiaohui Chen and Dr Amirul Khan) shifted the lens underground. When heavy rain falls on vegetated soil, infiltration is governed by the <strong>Richards equation</strong> with a sink term for root water uptake. The mathematical headache sits right at the ground surface: before saturation, rainfall rate controls how fast water enters the soil; the moment the surface saturates and <strong>ponding</strong> begins, the boundary condition abruptly switches to a prescribed pressure head. Worse, the timing of that switch depends on the solution itself and on how plant roots are distributed with depth.</p>
+
+                    <div class="post-image">
+                        <img src="../../images/news-blog/digital-twins/jiaxian-presenting.jpg" alt="Jiaxian Li presenting decomposed physics-informed operator learning for rainfall infiltration and ponding in rooted soil beside his projected equations and root-uptake diagrams" loading="lazy">
+                        <p class="image-caption">Jiaxian Li walking the group through the Richards equation, the flux-to-head surface boundary transition at ponding, and the four root water uptake profiles used to train and test his decomposed operator framework.</p>
+                    </div>
+
+                    <p>To predict soil-water evolution rapidly across many root architectures without rerunning slow numerical solvers every time, Jiaxian developed a <strong>decomposed physics-informed deep operator network (PI-DeepONet)</strong> on the University's high-performance computing cluster. Instead of forcing one neural network to absorb the sharp jump at ponding, he splits the physics into two parts: an auxiliary field (background infiltration without roots plus a root-uptake source response) and a <strong>causal boundary correction</strong> that switches on after ponding.</p>
+                    <p>Tested on <strong>400 held-out root uptake profiles</strong> across three soil types (silt loam, silty sand, and silt), the framework predicted ponding time to within a mean absolute error of <strong>0.06 to 0.37 minutes</strong>, with water-content root-mean-square error of 2.2 to 3.6 &times; 10<sup>&minus;5</sup> cm<sup>3</sup>/cm<sup>3</sup>. Asked who would use this outside a numerical-methods paper, Jiaxian pointed straight to <strong>slope stability and landslide mitigation</strong>: testing which tree and grass root distributions delay surface ponding and runoff before a slope fails.</p>
+
+                    <h2>4. Compressing a room into modes, and knowing when AI breaks</h2>
+                    <p>Closing the talks, WPE Deputy Director <strong>Dr Amirul Khan</strong> presented ongoing work led by doctoral researcher <strong>Osama</strong> on machine-learning surrogates for indoor airflow, thermal comfort, and airborne infection risk in hospitals, classrooms, and offices. Computational fluid dynamics (CFD) has long underpinned WPE's building-ventilation design, but full CFD is too slow for interactive multi-objective optimisation or real-time building control, taking hours per case when designers need hundreds of scenarios.</p>
+                    <p>Rather than asking a neural network to learn millions of mesh cells from scratch, the team compresses CFD snapshots using <strong>Proper Orthogonal Decomposition (POD)</strong> via Singular Value Decomposition, extracting the few dominant energetic flow modes that describe how air moves around furniture, inlets, and outlets. A surrogate then maps pixel-encoded room layouts straight to those modes in <strong>seconds rather than hours</strong>.</p>
+
+                    <div class="post-image">
+                        <img src="../../images/news-blog/digital-twins/amirul-presenting.jpg" alt="Dr Amirul Khan pointing to a Singular Value Decomposition diagram during the hybrid WPE Cake Meeting, with Dr Claire Grisaffi and Prof. Paul Eke visible online in Microsoft Teams" loading="lazy">
+                        <p class="image-caption">Dr Amirul Khan explaining how Singular Value Decomposition extracts dominant indoor-airflow modes, with Dr Claire Grisaffi and Prof. Paul Eke joining the discussion live on Microsoft Teams.</p>
+                    </div>
+
+                    <p>Equally valuable was Amirul's scepticism. Early hype around operator learning led some to claim CFD would soon be obsolete, yet in practice surrogates still struggle to generalise when room geometries deform across unseen boundaries (Gaussian Process Regression, for instance, broke down quickly on unfamiliar obstacle shifts). And no static model knows when someone opens a window or when sixty students walk into a lecture room. That is where WPE's wider strength comes in: pairing fast reduced-order models with <strong>live environmental sensors</strong> via data assimilation, testing assumptions in the downstairs <a href="aerobiology-chamber.html">Class II aerobiology chamber</a>, and checking predicted infection risk with our microbiologists.</p>
+
+                    <h2>The thread across the room</h2>
+                    <p>In the closing ten minutes, something telling happened. None of the people around the table worked across all four domains: transport safety, wastewater biohydrogen, unsaturated soil mechanics, and indoor fluid dynamics. Yet everyone recognised the same underlying grammar: Bayesian calibration, governing PDEs, surrogate compression, sparse field data, and the discipline of checking a clean digital model against an untidy physical world.</p>
+                    <p>That is a quiet statement of what WPE stands for. Whether the system is a hospital ward, a Bradford digester, a vegetated slope, or a junction in Bali, our engineering starts with physics, insists on empirical verification, and asks who will actually act on the output. It is also why interdisciplinary problems can no longer be solved in one office: the airflow modeller needs the sensor specialist, who needs the microbiologist, who needs the people working in low-resource settings.</p>
+
+                    <div class="cake-cta-box">
+                        <h2>Come for the cake, own a session in 2027</h2>
+                        <p>WPE Cake Meetings run <strong>monthly on Tuesdays (12:00 to 13:00, hybrid)</strong>, and the format is deliberately open. Not every month needs to be four research talks: past and planned formats include fellowship and grant-writing clinics, technical skills and solver workshops, career-trajectory conversations, shut-up-and-write sessions, and non-work cultural "Rainbow" gatherings.</p>
+                        <ul>
+                            <li><strong>Open 2027 monthly slots:</strong> 19 January (<em>Funders, REF and the spring calls</em>), 2 February (<em>Social science and water</em>), 2 March (<em>LCA and circular economy</em>), plus open dates in April, May (around <strong>WPE All-Hands in Leeds Week, 10–14 May 2027</strong>), and June.</li>
+                            <li><strong>How to get involved:</strong> Claim a date as an academic host or PGR/PDRA co-host, swap in your own topic, or suggest an idea even if you cannot host. One house rule from the sign-up sheet: find someone other than the host to bring the cake.</li>
+                        </ul>
+                        <p>See the full programme on our <a href="../../cake-meetings.html">Cake Meetings page</a> or email <a href="mailto:m.f.king@leeds.ac.uk">Dr Marco-Felipe King</a> to claim a 2027 slot.</p>
+                    </div>
+
+                    <section class="session-record" aria-label="Cake Meeting Session Record">
+                        <h2>Session Record</h2>
+                        <dl>
+                            <dt>Series</dt>
+                            <dd>WPE Monthly Cake Meetings (2026–2027 Series, Session 1)</dd>
+                            <dt>Date &amp; Format</dt>
+                            <dd>Tuesday 3 November 2026 &middot; Hybrid (School of Civil Engineering &amp; Microsoft Teams) &middot; Five-minute provocations and open discussion</dd>
+                            <dt>Session Chairs</dt>
+                            <dd>Dr Marco-Felipe King (Director of WPE) &amp; Dr Amirul Khan (Deputy Director of WPE)</dd>
+                            <dt>Speakers &amp; Talks</dt>
+                            <dd>
+                                <ul>
+                                    <li><strong>I Wayan Arnaya</strong> (Year 1 PGR): <em>Prediction and Prevention of Urban Road Crashes: A Design of Proactive Digital Twin for Transport Safety</em></li>
+                                    <li><strong>Khadija Al Balushi</strong> (Year 2 PGR): <em>Digital Twin Framework for Biohydrogen and Biomethane Recovery from Sewage Sludge</em></li>
+                                    <li><strong>Jiaxian Li</strong> (Year 2 PGR): <em>Decomposed Physics-Informed Operator Learning for Infiltration and Ponding with Root Water Uptake</em></li>
+                                    <li><strong>Dr Amirul Khan</strong> (presenting collaborative work with doctoral researcher Osama): <em>Reduced-Order Modelling and Machine Learning Surrogates for Indoor Airflow</em></li>
+                                </ul>
+                            </dd>
+                            <dt>Cross-Theme Discussants</dt>
+                            <dd>Dr Douglas Booker (Indoor Air), Dr Claire Grisaffi (Sanitation &amp; WASH, online), Prof. Paul Eke (RAEng Visiting Professor in Digital Twin Technology &amp; Systems Engineering, online)</dd>
+                            <dt>WPE Themes Linked</dt>
+                            <dd>Data-Driven &amp; Computational Methods, BioResources &amp; Circular Economy, Indoor Air Quality &amp; Airborne Infection, Water &amp; Geotechnics, Sanitation &amp; WASH (LMIC data constraints)</dd>
+                            <dt>External Partners Mentioned</dt>
+                            <dd>Esholt Wastewater Treatment Works (Bradford), Indonesia Ministry of Transportation, Institute for Transport Studies (University of Leeds)</dd>
+                        </dl>
+                    </section>
+
+                    <p><a href="../../cake-meetings.html">2026–2027 Cake Meetings schedule</a> &middot; <a href="../../methods.html">Data-driven and computational methods</a> &middot; <a href="../../bioresources.html">BioResources and Circular Economy</a> &middot; <a href="../../indoor-air.html">Indoor Air Quality</a> &middot; <a href="../../people.html">Meet our people</a></p>
+                </div>
+            </div>
+        </div>
+    </article>
+
+    <footer>
+        <div class="footer-container">
+            <div class="footer-section">
+                <div class="footer-logo">
+                    <img src="../../images/wpe_logo_colour.png" alt="WPE Logo">
+                    <h3>WPE</h3>
+                </div>
+                <p>Water, Public Health and Environmental Engineering Research Group</p>
+            </div>
+            <div class="footer-section">
+                <h3>Quick Links</h3>
+                <ul class="footer-links">
+                    <li><a href="../../index.html">Home</a></li>
+                    <li><a href="../../about.html">About</a></li>
+                    <li><a href="../../research-groups.html">Research Groups</a></li>
+                    <li><a href="../../news-blog.html">News &amp; Blog</a></li>
+                    <li><a href="../../people.html">People</a></li>
+                    <li><a href="../../facilities.html">Facilities</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h3>Events</h3>
+                <ul class="footer-links">
+                    <li><a href="../../cake-meetings.html">Cake Meetings</a></li>
+                </ul>
+            </div>
+            <div class="footer-section footer-contact">
+                <h3>Contact Us</h3>
+                <p><i class="fas fa-map-marker-alt"></i> School of Civil Engineering, University of Leeds</p>
+                <p><i class="fas fa-map-marker"></i> Woodhouse Lane, LS2 9JT, Leeds, UK</p>
+                <p><i class="fas fa-envelope"></i> m.f.king@leeds.ac.uk</p>
+            </div>
+        </div>
+        <div class="copyright">
+            &copy; <script>document.write(new Date().getFullYear())</script> Water, Public Health and Environmental Engineering Research Group. All rights reserved.
+        </div>
+    </footer>
+</body>
+</html>
