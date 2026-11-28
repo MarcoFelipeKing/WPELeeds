@@ -76,25 +76,25 @@
             </div>
         </section>
         
-        <!-- Featured Post -->
+        <!-- Featured Post (auto-populated from data/posts.js via js/news-blog.js) -->
         <section class="featured-post">
-            <div class="featured-post-container">
+            <div class="featured-post-container" id="featured-post-container">
                 <div class="featured-image">
-                    <img src="images/news-blog/digital-twins/khadija-presenting.jpg" alt="Khadija Al Balushi presenting her sewage-sludge Digital Twin framework at the WPE Cake Meeting">
+                    <img src="images/news-blog/cecam-launch/cecam-launch-lab.jpg" alt="Head of School Prof. Carlo Prato (left) and Prof. Cath Noakes (centre) inside the CECAM laboratory at the University of Leeds">
                     <div class="featured-label">Featured</div>
                 </div>
                 <div class="featured-content">
                     <div class="post-meta">
-                        <span class="post-category blog">Cake Meeting</span>
-                        <span class="post-date">27 November 2026</span>
+                        <span class="post-category news">Launch Event</span>
+                        <span class="post-date">28 November 2026</span>
                     </div>
-                    <h3>What a Digital Twin Actually Looks Like When It Meets Reality</h3>
-                    <p>Four researchers, five minutes each, and zero buzzword bingo: motorcycles in Bali, Bradford sewage sludge, rainwater hitting rooted soil, and indoor airflow surrogates at our opening 2026–2027 Cake Meeting.</p>
+                    <h3>CECAM Launches at Leeds: Opening a National Facility for Airborne Infection Research</h3>
+                    <p>On 18 November 2026, the University of Leeds officially launched CECAM, our EPSRC-funded walk-in Class II aerobiology chamber, bringing together researchers, industry partners, and public sector organisations to test ventilation, bioaerosol science, and far-UVC technologies.</p>
                     <div class="post-author">
-                        <img src="images/people/square/King_Marco-Felipe.jpg" alt="Dr Marco-Felipe King">
-                        <span>WPE Research Group &middot; Chaired by Dr Marco-Felipe King &amp; Dr Amirul Khan</span>
+                        <img src="images/people/square/Noakes_Catherine.jpg" alt="Prof. Cath Noakes OBE">
+                        <span>WPE Research Group &middot; Official launch held 18 November 2026</span>
                     </div>
-                    <a href="news-blog/posts/cake-meeting-digital-twins.html" class="btn btn-primary">Read Full Post</a>
+                    <a href="news-blog/posts/cecam-launch.html" class="btn btn-primary">Read Full Post</a>
                 </div>
             </div>
         </section>
@@ -104,6 +104,23 @@
             <h2 class="section-title">Latest Posts &amp; Announcements</h2>
             
             <div class="posts-grid" id="posts-container">
+                <!-- CECAM Launch -->
+                <div class="post-card" data-category="news">
+                    <div class="post-image">
+                        <img src="images/news-blog/cecam-launch/cecam-launch-lab.jpg" alt="Head of School Prof. Carlo Prato (left) and Prof. Cath Noakes (centre) inside the CECAM laboratory at the University of Leeds" loading="lazy">
+                        <div class="post-category news">Launch Event</div>
+                    </div>
+                    <div class="post-content">
+                        <h3><a href="news-blog/posts/cecam-launch.html">CECAM Launches at Leeds: Opening a National Facility for Airborne Infection Research</a></h3>
+                        <div class="post-meta">
+                            <span class="post-date">28 November 2026</span>
+                            <span class="post-author">WPE Research Group</span>
+                        </div>
+                        <p>On 18 November 2026, the University of Leeds officially launched CECAM, our EPSRC-funded walk-in Class II aerobiology chamber, bringing together researchers, industry partners, and public sector organisations.</p>
+                        <a href="news-blog/posts/cecam-launch.html" class="read-more">Read Full Post</a>
+                    </div>
+                </div>
+
                 <!-- Cake Meeting: Digital Twins -->
                 <div class="post-card" data-category="blog">
                     <div class="post-image">
@@ -293,7 +310,8 @@
         </div>
     </footer>
 
-    <!-- News & Blog JavaScript -->
-    <script src="js/news-blog.js"></script>
+    <!-- Shared News & Blog Data + Page JavaScript -->
+    <script src="data/posts.js?v=2"></script>
+    <script src="js/news-blog.js?v=2"></script>
 </body>
 </html>

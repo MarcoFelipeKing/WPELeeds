@@ -78,7 +78,7 @@ The Scopus API key is embedded in the Python scripts. Do not commit a new key; t
 ## Adding content
 
 ### New blog post
-Create `news-blog/posts/<slug>.html` following an existing post as template. Add a corresponding `.post-card` entry in `news-blog.html`.
+Create `news-blog/posts/<slug>.html` following an existing post as template, then prepend a new entry to `window.WPE_POSTS` in `data/posts.js`. Both the Home page (`index.html` via `js/home-news.js`) and the News & Blog page (`news-blog.html` via `js/news-blog.js`) render automatically from `data/posts.js`. (Optionally mirror the top entry in the static fallback markup of `index.html` and `news-blog.html` for no-JS crawlers.)
 
 ### New person
 Add a `.person-card` block in `people.html` with `data-role` and `data-group` attributes matching the existing filter values. Add CSV files `data/papers_<name>.csv` and `data/grants_<name>.csv` if needed. Add name to `wpe_staff.txt`.

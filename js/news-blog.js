@@ -1,5 +1,8 @@
 // News & Blog page functionality
 document.addEventListener('DOMContentLoaded', function() {
+    // Populate featured post and archive cards from shared data/posts.js if loaded
+    renderPostsFromData();
+
     // Initialize post filtering
     initPostFiltering();
     
@@ -9,12 +12,139 @@ document.addEventListener('DOMContentLoaded', function() {
     // Initialize load more functionality
     initLoadMore();
     
-    // Initialize newsletter subscription
-    initNewsletter();
-    
     // Add scroll animations
     initScrollAnimations();
 });
+
+// Build Featured Post and Latest Posts grid from window.WPE_POSTS (data/posts.js)
+function renderPostsFromData() {
+    if (!Array.isArray(window.WPE_POSTS) || window.WPE_POSTS.length === 0) return;
+
+    const featuredContainer = document.getElementById('featured-post-container');
+    const postsContainer = document.getElementById('posts-container');
+
+    const featured = window.WPE_POSTS.find(function(p) { return p.featured; }) || window.WPE_POSTS[0];
+
+    if (featuredContainer && featured) {
+        featuredContainer.textContent = '';
+
+        const imgWrap = document.createElement('div');
+        imgWrap.className = 'featured-image';
+        const img = document.createElement('img');
+        img.src = featured.image;
+        img.alt = featured.imageAlt || featured.title;
+        const label = document.createElement('div');
+        label.className = 'featured-label';
+        label.textContent = 'Featured';
+        imgWrap.appendChild(img);
+        imgWrap.appendChild(label);
+
+        const content = document.createElement('div');
+        content.className = 'featured-content';
+
+        const meta = document.createElement('div');
+        meta.className = 'post-meta';
+        const cat = document.createElement('span');
+        cat.className = 'post-category ' + (featured.category || 'blog');
+        cat.textContent = featured.categoryLabel || 'Blog';
+        const dt = document.createElement('span');
+        dt.className = 'post-date';
+        dt.textContent = featured.date;
+        meta.appendChild(cat);
+        meta.appendChild(dt);
+
+        const h3 = document.createElement('h3');
+        h3.textContent = featured.title;
+
+        const p = document.createElement('p');
+        p.textContent = featured.summary;
+
+        const authorWrap = document.createElement('div');
+        authorWrap.className = 'post-author';
+        if (featured.authorImage) {
+            const aImg = document.createElement('img');
+            aImg.src = featured.authorImage;
+            aImg.alt = featured.author || 'WPE Research Group';
+            authorWrap.appendChild(aImg);
+        }
+        const aSpan = document.createElement('span');
+        aSpan.textContent = featured.authorLine || featured.author || 'WPE Research Group';
+        authorWrap.appendChild(aSpan);
+
+        const btn = document.createElement('a');
+        btn.href = featured.url;
+        btn.className = 'btn btn-primary';
+        btn.textContent = featured.ctaLabel || 'Read Full Post';
+
+        content.appendChild(meta);
+        content.appendChild(h3);
+        content.appendChild(p);
+        content.appendChild(authorWrap);
+        content.appendChild(btn);
+
+        featuredContainer.appendChild(imgWrap);
+        featuredContainer.appendChild(content);
+    }
+
+    if (postsContainer) {
+        postsContainer.textContent = '';
+
+        window.WPE_POSTS.forEach(function(post) {
+            const card = document.createElement('div');
+            card.className = 'post-card';
+            card.setAttribute('data-category', post.category || 'blog');
+
+            const imgWrap = document.createElement('div');
+            imgWrap.className = 'post-image';
+            const img = document.createElement('img');
+            img.src = post.image;
+            img.alt = post.imageAlt || post.title;
+            img.loading = 'lazy';
+            const cat = document.createElement('div');
+            cat.className = 'post-category ' + (post.category || 'blog');
+            cat.textContent = post.categoryLabel || 'Blog';
+            imgWrap.appendChild(img);
+            imgWrap.appendChild(cat);
+
+            const content = document.createElement('div');
+            content.className = 'post-content';
+
+            const h3 = document.createElement('h3');
+            const titleLink = document.createElement('a');
+            titleLink.href = post.url;
+            titleLink.textContent = post.title;
+            h3.appendChild(titleLink);
+
+            const meta = document.createElement('div');
+            meta.className = 'post-meta';
+            const dt = document.createElement('span');
+            dt.className = 'post-date';
+            dt.textContent = post.date;
+            const auth = document.createElement('span');
+            auth.className = 'post-author';
+            auth.textContent = post.author || 'WPE Research Group';
+            meta.appendChild(dt);
+            meta.appendChild(auth);
+
+            const p = document.createElement('p');
+            p.textContent = post.summary;
+
+            const more = document.createElement('a');
+            more.href = post.url;
+            more.className = 'read-more';
+            more.textContent = post.ctaLabel || 'Read More';
+
+            content.appendChild(h3);
+            content.appendChild(meta);
+            content.appendChild(p);
+            content.appendChild(more);
+
+            card.appendChild(imgWrap);
+            card.appendChild(content);
+            postsContainer.appendChild(card);
+        });
+    }
+}
 
 // Post filtering functionality
 function initPostFiltering() {

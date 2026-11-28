@@ -1,0 +1,138 @@
+// Single source of truth for WPE News & Blog posts (ordered newest first).
+// Adding a new entry at the top of window.WPE_POSTS automatically updates:
+//   1. The Home page (index.html) "Latest News & Blog" 3-card strip (via js/home-news.js)
+//   2. The News & Blog page (news-blog.html) Featured Post and archive grid (via js/news-blog.js)
+
+window.WPE_POSTS = [
+    {
+        slug: 'cecam-launch',
+        title: 'CECAM Launches at Leeds: Opening a National Facility for Airborne Infection Research',
+        date: '28 November 2026',
+        category: 'news',
+        categoryLabel: 'Launch Event',
+        author: 'WPE Research Group',
+        authorImage: 'images/people/square/Noakes_Catherine.jpg',
+        authorLine: 'WPE Research Group \u00b7 Official launch held 18 November 2026',
+        summary: 'On 18 November 2026, the University of Leeds officially launched CECAM, our EPSRC-funded walk-in Class II aerobiology chamber, bringing together researchers, industry partners, and public sector organisations to test ventilation, bioaerosol science, and far-UVC technologies.',
+        image: 'images/news-blog/cecam-launch/cecam-launch-lab.jpg',
+        imageAlt: 'Head of School Prof. Carlo Prato (left) and Prof. Cath Noakes (centre) inside the CECAM laboratory at the University of Leeds',
+        url: 'news-blog/posts/cecam-launch.html',
+        ctaLabel: 'Read Full Post',
+        featured: true
+    },
+    {
+        slug: 'cake-meeting-digital-twins',
+        title: 'What a Digital Twin Actually Looks Like When It Meets Reality',
+        date: '27 November 2026',
+        category: 'blog',
+        categoryLabel: 'Cake Meeting',
+        author: 'WPE Cake Meeting (3 Nov 2026)',
+        authorImage: 'images/people/square/King_Marco-Felipe.jpg',
+        authorLine: 'WPE Research Group \u00b7 Chaired by Dr Marco-Felipe King & Dr Amirul Khan',
+        summary: 'Motorcycles in Bali, Bradford sewage sludge, rooted soils, and indoor airflow surrogates: four honest takes on digital twins from our November Cake Meeting, plus how to co-host in 2027.',
+        image: 'images/news-blog/digital-twins/khadija-presenting.jpg',
+        imageAlt: 'Khadija Al Balushi presenting her sewage-sludge Digital Twin framework at the WPE Cake Meeting',
+        url: 'news-blog/posts/cake-meeting-digital-twins.html',
+        ctaLabel: 'Read More',
+        featured: false
+    },
+    {
+        slug: 'overshoot-2026',
+        title: 'Country Overshoot Days 2026',
+        date: '8 October 2026',
+        category: 'blog',
+        categoryLabel: 'Data',
+        author: 'BioResources & the Circular Economy',
+        summary: 'Earth Overshoot Day fell on 30 July. Qatar would reach it on 4 February, Honduras on 27 November, and thirteen countries never. All 82, on one timeline.',
+        image: 'images/news-blog/overshoot/kalerwe-market.jpg',
+        imageAlt: 'Fruit and vegetable waste at Kalerwe Market, Kampala',
+        url: 'news-blog/posts/overshoot-2026.html',
+        ctaLabel: 'Read More',
+        featured: false
+    },
+    {
+        slug: 'aerobiology-chamber',
+        title: 'Forty cubic metres of controlled air',
+        date: '7 October 2026',
+        category: 'blog',
+        categoryLabel: 'Research',
+        author: 'Dr Marco-Felipe King',
+        authorImage: 'images/people/square/King_Marco-Felipe.jpg',
+        summary: 'You cannot run a controlled experiment on an occupied hospital ward. So we built a room where you can, and this is what we do in it.',
+        image: 'images/news-blog/chamber/manikin-sensors.jpg',
+        imageAlt: 'A heated thermal manikin in the darkened aerobiology chamber, surrounded by sensors',
+        url: 'news-blog/posts/aerobiology-chamber.html',
+        ctaLabel: 'Read More',
+        featured: false
+    },
+    {
+        slug: 'flooded-latrines',
+        title: 'When the flood reaches the latrine',
+        date: '7 October 2026',
+        category: 'blog',
+        categoryLabel: 'Research',
+        author: 'Dr Zhe Zhan',
+        summary: 'Pit latrines were never designed for floods. Fieldwork in India and Uganda, and an hour of flooding simulated in CFD, show what comes out of one when the water rises.',
+        image: 'images/news-blog/zhe/latrine-sampling.jpg',
+        imageAlt: 'A researcher sampling sludge from a pit latrine',
+        url: 'news-blog/posts/flooded-latrines.html',
+        ctaLabel: 'Read More',
+        featured: false
+    },
+    {
+        slug: 'pettenkofer-award-2026',
+        title: 'Prof. Cath Noakes Receives the 2026 Pettenkofer Award',
+        date: 'July 2026',
+        category: 'achievement',
+        categoryLabel: 'Achievement',
+        author: 'Indoor Air 2026',
+        summary: 'Prof. Cath Noakes OBE FREng has been awarded the Pettenkofer Award, the highest honour of the International Society of Indoor Air Quality and Climate (ISIAQ), recognising her leadership in airborne infection science and building ventilation.',
+        image: 'images/people/square/Noakes_Catherine.jpg',
+        imageAlt: 'Prof. Cath Noakes OBE',
+        url: 'research/covid19-impact.html',
+        ctaLabel: 'Read Impact Story',
+        featured: false
+    },
+    {
+        slug: 'biocool-ayrton-challenge',
+        title: '\u00a31.75M Ayrton Challenge Award to Scale Off-Grid Biomethane Milk Cooling',
+        date: '2025\u20132026',
+        category: 'news',
+        categoryLabel: 'News',
+        author: 'Dr Cynthia Kusin Okoro-Shekwaga',
+        summary: 'Following pilot trials in Kampala and rural Ugandan dairy cooperatives, the BioCool team has secured \u00a31.75M from Innovate UK\'s Ayrton Challenge Energy programme to scale solar-assisted anaerobic digestion and Cooling-as-a-Service.',
+        image: 'images/spotlights/cynthia/bioreactor-simulator.jpg',
+        imageAlt: 'Dr Cynthia Okoro-Shekwaga in the BioResources Lab',
+        url: 'spotlights/cynthia/index.html',
+        ctaLabel: 'Read Spotlight',
+        featured: false
+    },
+    {
+        slug: 'spotlight-subarna-sivashanmugam',
+        title: 'Decarbonising Concrete and Cement: Life Cycle Assessment & Circular Construction',
+        date: '2025\u20132026',
+        category: 'blog',
+        categoryLabel: 'Spotlight',
+        author: 'Dr Subarna Sivashanmugam',
+        summary: 'Assessing the whole-life environmental and cost impacts of reinforced concrete slabs and belite-calcium sulfoaluminate (BCSA) cement manufactured from industrial by-products.',
+        image: 'images/research/rc_slab_construction.jpg',
+        imageAlt: 'Reinforced concrete slab construction and life cycle assessment',
+        url: 'news-blog/posts/spotlight-subarna-sivashanmugam.html',
+        ctaLabel: 'Read Spotlight',
+        featured: false
+    },
+    {
+        slug: 'ecr-branding-project',
+        title: 'Behind the Brand: How Our ECRs Developed the WPE Visual Identity',
+        date: '22 March 2025',
+        category: 'blog',
+        categoryLabel: 'Blog',
+        author: 'Anushi Khandare',
+        summary: 'Five doctoral researchers designed the logo, the five colours, the typefaces, and the pattern that this website runs on. The assets, and the reasoning behind them.',
+        image: 'images/news-blog/ecr-branding/mockup-business-card.jpg',
+        imageAlt: 'WPE business cards carrying the monogram, the brand pattern and the group\'s colours',
+        url: 'news-blog/posts/ecr-branding-project.html',
+        ctaLabel: 'Read More',
+        featured: false
+    }
+];

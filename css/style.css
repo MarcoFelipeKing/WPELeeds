@@ -409,22 +409,95 @@ nav ul li a:hover, nav ul li a.active {
     border-radius: 10px;
     overflow: hidden;
     box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+    display: flex;
+    flex-direction: column;
+    transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.news-item:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 10px 24px rgba(0,0,0,0.12);
+}
+
+.news-image-link {
+    display: block;
+    overflow: hidden;
 }
 
 .news-item img {
     width: 100%;
     height: 200px;
     object-fit: cover;
+    display: block;
 }
 
 .news-content {
     padding: 1.5rem;
+    display: flex;
+    flex-direction: column;
+    flex: 1;
+}
+
+.news-meta {
+    display: flex;
+    align-items: center;
+    gap: 0.65rem;
+    margin-bottom: 0.65rem;
+    flex-wrap: wrap;
+}
+
+.news-badge {
+    display: inline-block;
+    padding: 0.2rem 0.6rem;
+    border-radius: 999px;
+    background-color: #eef5fb;
+    color: var(--secondary-blue);
+    font-size: 0.78rem;
+    font-weight: 700;
 }
 
 .news-date {
-    color: var(--teal);
-    font-size: 0.9rem;
-    margin-bottom: 0.5rem;
+    color: #5b6b7a;
+    font-size: 0.88rem;
+    margin-bottom: 0;
+}
+
+.news-content h3 {
+    font-size: 1.18rem;
+    line-height: 1.35;
+    margin-bottom: 0.65rem;
+}
+
+.news-content h3 a {
+    color: var(--dark-gray);
+}
+
+.news-content h3 a:hover {
+    color: var(--secondary-blue);
+}
+
+.news-content p {
+    font-size: 0.95rem;
+    color: #555;
+    margin-bottom: 1rem;
+    flex: 1;
+}
+
+.news-read-more {
+    color: var(--secondary-blue);
+    font-weight: 700;
+    font-size: 0.92rem;
+    align-self: flex-start;
+}
+
+.news-read-more:hover {
+    color: var(--primary-blue);
+    text-decoration: underline;
+}
+
+.news-more {
+    text-align: center;
+    margin-top: 2.5rem;
 }
 
 /* About Page Styles */
