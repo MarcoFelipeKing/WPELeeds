@@ -3,31 +3,40 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>WPE - Water, Public Health and Environmental Engineering</title>
+    <title>WPE Leeds: Water, Public Health and Environmental Engineering research</title>
+    <meta name="description" content="The Water, Public Health and Environmental Engineering group at the University of Leeds researches healthy buildings, water, sanitation and bioresources, with 30 staff and more than 50 doctoral researchers.">
+    <link rel="canonical" href="https://www.wpeleeds.org/">
+    <meta name="theme-color" content="#18294a">
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="WPE Leeds">
+    <meta property="og:title" content="Water, Public Health and Environmental Engineering at Leeds">
+    <meta property="og:description" content="Research on healthy buildings, resilient water and sanitation systems, and circular bioresources at the University of Leeds School of Civil Engineering.">
+    <meta property="og:url" content="https://www.wpeleeds.org/">
+    <meta property="og:image" content="https://www.wpeleeds.org/images/people/tatiana_hero.jpg">
+    <meta name="twitter:card" content="summary_large_image">
     <!-- Font imports -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;500;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;500;600;700;800&family=Source+Serif+4:opsz,wght@8..60,500;8..60,600&display=swap" rel="stylesheet">
     <!-- Font Awesome -->
     <script src="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/js/all.min.js"></script>
     <!-- Main Stylesheet -->
     <link rel="stylesheet" href="css/style.css">
-    <!-- Hero script -->
-    <script src="js/hero.js" defer></script>
-    <!-- Stats script -->
-    <script src="js/stats.js" defer></script>
+    <link rel="stylesheet" href="css/home.css">
+    <!-- Site menu (not deferred: sets the header layout before first paint) -->
+    <script src="js/nav.js"></script>
     <!-- Favicon -->
     <link rel="icon" href="images/wpe_favico.ico" type="image/x-icon">
 </head>
-<body>
+<body class="page-home">
     <!-- Header -->
     <header>
         <div class="header-container">
             <div class="logo">
-                <img src="images/leeds_logo_black_on_white_bk.jpg" alt="University of Leeds Logo" style="width:120px; height: auto;">    
+                <img src="images/leeds_logo_black_on_white_bk.jpg" alt="University of Leeds" class="logo-uni" width="400" height="114">
             </div>
             <div class="logo">
-                <img src="images/wpe_logo_colour.png" alt="WPE Logo"> 
+                <img src="images/wpe_logo_colour.png" alt="WPE home" width="1905" height="915">
             </div>
             <nav>
                 <ul>
@@ -43,28 +52,6 @@
             </nav>
         </div>
     </header>
-
-    <!-- Hero Section -->
-    <section class="hero">
-        <div class="hero-background">
-            <img src="images/facilities/hach_robot.jpg" alt="Researchers loading samples into the HACH analytical robot in the water laboratory" class="hero-image active">
-            <img src="images/research/cfd_SilsoePic1.png" alt="Computational fluid dynamics simulation of airflow" class="hero-image">
-            <img src="images/people/tatiana_hero.jpg" alt="WPE researchers at work" class="hero-image">
-        </div>
-        <div class="hero-content">
-            <h2 class="display-text">Water, Public Health<br>and Environmental Engineering</h2>
-            <p class="hero-tagline"><em>Based in the School of Civil Engineering at the University of Leeds.</em><br>Engineering healthy buildings, resilient water and sanitation systems, and circular bioresources.</p>
-            <p class="hero-description">Our interdisciplinary community brings together 30 academic and research staff and more than 50 doctoral researchers across four core research themes and shared experimental and computational methods.</p>
-            <div class="hero-ctas">
-                <a href="research-groups.html" class="btn btn-primary">Discover Our Research</a>
-                <a href="people.html" class="btn btn-secondary">Meet Our Team</a>
-            </div>
-        </div>
-        <div class="hero-scroll-indicator">
-            <span>Scroll to explore</span>
-            <i class="fas fa-chevron-down"></i>
-        </div>
-    </section>
 
     <!-- Script to highlight current page in navigation -->
     <script>
@@ -92,317 +79,299 @@
         }
     </script>
 
-    <!-- Department Statistics -->
-    <section class="stats-section">
-        <div class="stats-container">
-            <div class="stat-item">
-                <div class="stat-number" data-count="30">0</div>
-                <div class="stat-label">Academic &amp; research staff</div>
+    <main id="content">
+    <!-- Hero -->
+    <section class="hero">
+        <div class="hero-panel">
+            <p class="hero-eyebrow">University of Leeds &middot; School of Civil Engineering</p>
+            <h1 class="display-text">Water, Public Health and Environmental Engineering</h1>
+            <p class="hero-lede">We engineer healthy buildings, resilient water and sanitation systems, and circular bioresources, across four research themes and shared experimental and computational methods.</p>
+            <div class="hero-ctas">
+                <a href="research-groups.html" class="btn btn-primary">Explore our research</a>
+                <a href="people.html" class="btn btn-secondary">Meet our team</a>
             </div>
-            <div class="stat-item">
-                <div class="stat-number" data-count="50" data-suffix="+">0</div>
-                <div class="stat-label">Doctoral researchers</div>
-            </div>
-            <div class="stat-item">
-                <div class="stat-number" data-count="500" data-suffix="+">0</div>
-                <div class="stat-label">Researchers in water@leeds</div>
-            </div>
-            <div class="stat-item">
-                <div class="stat-number" data-count="2">0</div>
-                <div class="stat-label">EPSRC Centres for Doctoral Training</div>
-            </div>
+            <ul class="hero-facts">
+                <li><strong>30</strong><span>Academic &amp; research staff</span></li>
+                <li><strong>50+</strong><span>Doctoral researchers</span></li>
+                <li><strong>500+</strong><span>Researchers in water@leeds</span></li>
+                <li><strong>2</strong><span>EPSRC Centres for Doctoral Training</span></li>
+            </ul>
+        </div>
+        <div class="hero-photo">
+            <img src="images/people/tatiana_hero.jpg" alt="A WPE researcher holding a flask of green culture beside a photobioreactor in the laboratory" fetchpriority="high" width="1400" height="701">
         </div>
     </section>
 
-    <!-- Featured Section -->
-    <section class="featured">
-        <h2 class="section-title">Featured Research &amp; Impact</h2>
-        <div class="featured-grid">
-            <div class="featured-item">
-                <img src="images/research/bioresources.jpeg" alt="BioCool Biomethane Cooling">
-                <div class="featured-content">
-                    <h3>Powering Uganda’s Clean Energy Future</h3>
-                    <p>Backed by £1.75M in Ayrton Challenge Energy funding, our BioCool programme combines solar-assisted anaerobic digestion with an “Energy as a Service” model to deliver off-grid milk cooling for smallholder dairy farmers.</p>
-                    <a href="research/biocool.html" class="read-more-button">Read More</a>
-                </div>
+    <!-- Featured research and impact -->
+    <section class="home-section">
+        <div class="wrap">
+            <div class="section-head">
+                <h2 class="section-title">Featured Research &amp; Impact</h2>
             </div>
-            <div class="featured-item">
-                <img src="images/research/hecoira.png" alt="HECOIRA Hospital Infection Modelling">
-                <div class="featured-content">
-                    <h3>Modelling Infection Transmission in Hospitals</h3>
-                    <p>Combining full-scale aerobiology chamber trials, ward sensor networks, and real-time CFD simulation to understand how respiratory pathogens move through buildings, shaping NHS and WHO ventilation guidance.</p>
-                    <a href="research/covid19-impact.html" class="read-more-button">Read Impact Story</a>
-                </div>
-            </div>
-            <div class="featured-item">
-                <img src="images/research/sanitation-lab.jpg" alt="Mapping Urban Sanitation Services">
-                <div class="featured-content">
-                    <h3>Mapping Unsafely Managed Sanitation Globally</h3>
-                    <p>Co-developed at Leeds, the Shit Flow Diagram (SFD) transformed how over 100 cities diagnose sanitation failures, underpinned UN SDG Target 6.2, and informed over US$1.1 billion in urban sanitation investment.</p>
-                    <a href="research/sanitation-impact.html" class="read-more-button">Read Impact Story</a>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- Research Groups -->
-    <section class="research-groups">
-        <h2 class="section-title">Our Four Core Research Themes &amp; Cross-Cutting Methods</h2>
-        <div class="group-cards">
-            <a href="indoor-air.html" class="group-card indoor-air">
-                <i class="fas fa-wind"></i>
-                <span class="theme-badge">Core Theme 1</span>
-                <h3>Indoor Air Quality &amp; Airborne Infection</h3>
-                <p>Airborne infection control, building ventilation, bioaerosol sensing, and indoor air quality justice.</p>
-            </a>
-            <a href="water.html" class="group-card water">
-                <i class="fas fa-tint"></i>
-                <span class="theme-badge">Core Theme 2</span>
-                <h3>Water Supply &amp; Treatment</h3>
-                <p>Water supply, treatment, microplastics removal, flood risk, hydraulic transients, and subsurface geochemistry.</p>
-            </a>
-            <a href="sanitation.html" class="group-card sanitation">
-                <i class="fas fa-toilet"></i>
-                <span class="theme-badge">Core Theme 3</span>
-                <h3>Sanitation, Wastewater &amp; Faecal Sludge Management</h3>
-                <p>Climate-resilient urban and rural sanitation, wastewater engineering, faecal sludge management, and public health governance.</p>
-            </a>
-            <a href="bioresources.html" class="group-card bioresources">
-                <i class="fas fa-seedling"></i>
-                <span class="theme-badge">Core Theme 4</span>
-                <h3>BioResources &amp; the Circular Economy</h3>
-                <p>Anaerobic digestion, microalgae biorefineries, digestate valorisation, environmental geochemistry, and low-carbon construction materials.</p>
-            </a>
-            <a href="methods.html" class="group-card methods">
-                <i class="fas fa-microchip"></i>
-                <span class="theme-badge">Cross-Cutting Theme</span>
-                <h3>Data-Driven &amp; Computational Methods</h3>
-                <p>Aerobiology chamber testing, environmental microbiology, CFD, physics-informed AI surrogates, QMRA, and LCA across all themes.</p>
-            </a>
-        </div>
-    </section>
-
-    <!-- Events Section -->
-    <section class="events">
-        <h2 class="section-title">Cake Meetings &amp; Group Events (2026–2027)</h2>
-        <div class="events-container">
-            <div class="cake-meeting">
-                <div class="cake-meeting-image" style="background-image: url('images/research/overview_Q_165.jpg');"></div>
-                <div class="cake-meeting-content">
-                    <div class="cake-meeting-date">Tuesday 3 November 2026 • Completed</div>
-                    <div class="cake-meeting-type">Research Theme Session</div>
-                    <h3>Digital Twins &amp; AI in WPE</h3>
-                    <p>Hosted by Dr Marco-Felipe King and Dr Amirul Khan, featuring presentations by I Wayan Arnaya, Khadija, Jiaxian, and Dr Amirul Khan on digital twins and physics-informed machine learning.</p>
-                    <a href="cake-meetings.html" class="btn btn-primary">Session Summary</a>
-                </div>
-            </div>
-            <div class="cake-meeting">
-                <div class="cake-meeting-image" style="background-image: url('images/news-blog/digital-twins/khadija-presenting.jpg');"></div>
-                <div class="cake-meeting-content">
-                    <div class="cake-meeting-date">Monthly (Tuesdays, 12:00–13:00) &bull; 2026–2027 Series</div>
-                    <div class="cake-meeting-type">Joint Academic &amp; ECR Series</div>
-                    <h3>WPE Cake Meetings (2026–2027 Series)</h3>
-                    <p>Run jointly by academic and ECR staff, our monthly hybrid seminars bring WPE together for short provocations, skills workshops, and discussion. Read the November Digital Twins recap or claim an open 2027 slot.</p>
-                    <a href="cake-meetings.html" class="btn btn-primary">View Schedule</a>
-                </div>
-            </div>
-            <div class="cake-meeting">
-                <div class="cake-meeting-image" style="background-image: url('images/building_roger.jpg');"></div>
-                <div class="cake-meeting-content">
-                    <div class="cake-meeting-date">10–14 May 2027 &bull; University of Leeds</div>
-                    <div class="cake-meeting-type">Annual Flagship Week</div>
-                    <h3>WPE All-Hands in Leeds Week</h3>
-                    <p>Five days bringing together our academic staff, postdocs, technical staff, and doctoral researchers for daily 11:00 AM coffees, the School PGR Conference, CDT panels, and the WPE AGM.</p>
-                    <a href="cake-meetings.html#all-hands-week" class="btn btn-primary">Learn More</a>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- News & Blog Section (auto-populated from data/posts.js via js/home-news.js) -->
-    <section class="news">
-        <h2 class="section-title">Latest News &amp; Blog</h2>
-        <div class="news-grid" id="home-news-grid">
-            <article class="news-item">
-                <a href="news-blog/posts/cecam-launch.html" class="news-image-link">
-                    <img src="images/news-blog/cecam-launch/cecam-launch-lab.jpg" alt="Head of School Prof. Carlo Prato (left) and Prof. Cath Noakes (centre) inside the CECAM laboratory at the University of Leeds" loading="lazy">
+            <div class="story-grid">
+                <a href="research/biocool.html" class="story-card">
+                    <span class="card-photo"><img src="images/home/featured-biocool.jpg" alt="Researchers testing biogas with a gas analyser in a laboratory at Makerere University, Uganda" loading="lazy" width="760" height="506"></span>
+                    <span class="story-body">
+                        <span class="card-label">Bioenergy &middot; Uganda</span>
+                        <h3>Powering Uganda’s Clean Energy Future</h3>
+                        <p>Backed by £1.75M in Ayrton Challenge Energy funding, our BioCool programme combines solar-assisted anaerobic digestion with an “Energy as a Service” model to deliver off-grid milk cooling for smallholder dairy farmers.</p>
+                        <span class="card-more">Read the BioCool story<i class="fas fa-arrow-right" aria-hidden="true"></i></span>
+                    </span>
                 </a>
-                <div class="news-content">
-                    <div class="news-meta">
-                        <span class="news-badge">Launch Event</span>
-                        <span class="news-date">28 November 2026</span>
-                    </div>
-                    <h3><a href="news-blog/posts/cecam-launch.html">CECAM Launches at Leeds: Opening a National Facility for Airborne Infection Research</a></h3>
-                    <p>On 18 November 2026, the University of Leeds officially launched CECAM, our EPSRC-funded walk-in Class II aerobiology chamber, bringing together researchers, industry partners, and public sector organisations.</p>
-                    <a href="news-blog/posts/cecam-launch.html" class="news-read-more">Read Full Post</a>
-                </div>
-            </article>
-            <article class="news-item">
-                <a href="news-blog/posts/cake-meeting-digital-twins.html" class="news-image-link">
-                    <img src="images/news-blog/digital-twins/khadija-presenting.jpg" alt="Khadija Al Balushi presenting her sewage-sludge Digital Twin framework at the WPE Cake Meeting" loading="lazy">
+                <a href="research/covid19-impact.html" class="story-card">
+                    <span class="card-photo"><img src="images/home/featured-chamber.jpg" alt="A breathing manikin surrounded by sensors inside the Leeds aerobiology chamber" loading="lazy" width="760" height="570"></span>
+                    <span class="story-body">
+                        <span class="card-label">Indoor air &middot; Healthcare</span>
+                        <h3>Modelling Infection Transmission in Hospitals</h3>
+                        <p>Combining full-scale aerobiology chamber trials, ward sensor networks, and real-time CFD simulation to understand how respiratory pathogens move through buildings, shaping NHS and WHO ventilation guidance.</p>
+                        <span class="card-more">Read the impact story<i class="fas fa-arrow-right" aria-hidden="true"></i></span>
+                    </span>
                 </a>
-                <div class="news-content">
-                    <div class="news-meta">
-                        <span class="news-badge">Cake Meeting</span>
-                        <span class="news-date">27 November 2026</span>
-                    </div>
-                    <h3><a href="news-blog/posts/cake-meeting-digital-twins.html">What a Digital Twin Actually Looks Like When It Meets Reality</a></h3>
-                    <p>Motorcycles in Bali, Bradford sewage sludge, rooted soils, and indoor airflow surrogates: four honest takes on digital twins from our November Cake Meeting, plus how to co-host in 2027.</p>
-                    <a href="news-blog/posts/cake-meeting-digital-twins.html" class="news-read-more">Read More</a>
-                </div>
-            </article>
-            <article class="news-item">
-                <a href="news-blog/posts/overshoot-2026.html" class="news-image-link">
-                    <img src="images/news-blog/overshoot/kalerwe-market.jpg" alt="Fruit and vegetable waste at Kalerwe Market, Kampala" loading="lazy">
+                <a href="research/sanitation-impact.html" class="story-card">
+                    <span class="card-photo"><img src="images/home/featured-sanitation.jpg" alt="A sanitation worker in protective clothing inspecting a pit latrine" loading="lazy" width="675" height="900"></span>
+                    <span class="story-body">
+                        <span class="card-label">Sanitation &middot; Global</span>
+                        <h3>Mapping Unsafely Managed Sanitation Globally</h3>
+                        <p>Co-developed at Leeds, the Shit Flow Diagram (SFD) transformed how over 100 cities diagnose sanitation failures, underpinned UN SDG Target 6.2, and informed over US$1.1 billion in urban sanitation investment.</p>
+                        <span class="card-more">Read the impact story<i class="fas fa-arrow-right" aria-hidden="true"></i></span>
+                    </span>
                 </a>
-                <div class="news-content">
-                    <div class="news-meta">
-                        <span class="news-badge">Data</span>
-                        <span class="news-date">8 October 2026</span>
-                    </div>
-                    <h3><a href="news-blog/posts/overshoot-2026.html">Country Overshoot Days 2026</a></h3>
-                    <p>Earth Overshoot Day fell on 30 July. Qatar would reach it on 4 February, Honduras on 27 November, and thirteen countries never. All 82, on one timeline.</p>
-                    <a href="news-blog/posts/overshoot-2026.html" class="news-read-more">Read More</a>
-                </div>
-            </article>
+            </div>
         </div>
-        <div class="news-more">
-            <a href="news-blog.html" class="btn btn-secondary">View All News &amp; Blog Posts</a>
+    </section>
+
+    <!-- Research themes -->
+    <section class="home-section home-section--alt">
+        <div class="wrap">
+            <div class="section-head">
+                <h2 class="section-title">Four Research Themes &amp; Shared Methods</h2>
+                <a href="research-groups.html" class="text-link">All research groups<i class="fas fa-arrow-right" aria-hidden="true"></i></a>
+            </div>
+            <div class="theme-grid">
+                <a href="indoor-air.html" class="theme-card theme-card--indoor-air">
+                    <span class="card-photo"><img src="images/home/theme-indoor-air.jpg" alt="A researcher measuring a vent inside the indoor air test chamber" loading="lazy" width="760" height="570"></span>
+                    <span class="theme-body">
+                        <span class="card-label">Theme 1</span>
+                        <h3>Indoor Air Quality &amp; Airborne Infection</h3>
+                        <p>Airborne infection control, building ventilation, bioaerosol sensing, and indoor air quality justice.</p>
+                    </span>
+                </a>
+                <a href="water.html" class="theme-card theme-card--water">
+                    <span class="card-photo"><img src="images/home/theme-water.jpg" alt="A researcher running jar tests on a water treatment rig" loading="lazy" width="760" height="375"></span>
+                    <span class="theme-body">
+                        <span class="card-label">Theme 2</span>
+                        <h3>Water Supply &amp; Treatment</h3>
+                        <p>Water supply, treatment, microplastics removal, flood risk, hydraulic transients, and subsurface geochemistry.</p>
+                    </span>
+                </a>
+                <a href="sanitation.html" class="theme-card theme-card--sanitation">
+                    <span class="card-photo"><img src="images/home/theme-sanitation.jpg" alt="A worker in protective clothing standing at a latrine emptying point" loading="lazy" width="675" height="900"></span>
+                    <span class="theme-body">
+                        <span class="card-label">Theme 3</span>
+                        <h3>Sanitation, Wastewater &amp; Faecal Sludge Management</h3>
+                        <p>Climate-resilient urban and rural sanitation, wastewater engineering, faecal sludge management, and public health governance.</p>
+                    </span>
+                </a>
+                <a href="bioresources.html" class="theme-card theme-card--bioresources">
+                    <span class="card-photo"><img src="images/home/theme-bioresources.jpg" alt="A researcher loading samples into an automated analyser in the BioResources laboratory" loading="lazy" width="760" height="380"></span>
+                    <span class="theme-body">
+                        <span class="card-label">Theme 4</span>
+                        <h3>BioResources &amp; the Circular Economy</h3>
+                        <p>Anaerobic digestion, microalgae biorefineries, digestate valorisation, environmental geochemistry, and low-carbon construction materials.</p>
+                    </span>
+                </a>
+            </div>
+            <a href="methods.html" class="theme-band">
+                <span class="card-photo"><img src="images/home/theme-methods.jpg" alt="A computational fluid dynamics simulation of airflow around buildings" loading="lazy" width="760" height="427"></span>
+                <span class="theme-body">
+                    <span class="card-label">Across all four themes</span>
+                    <h3>Data-Driven &amp; Computational Methods</h3>
+                    <p>Aerobiology chamber testing, environmental microbiology, CFD, physics-informed AI surrogates, QMRA, and LCA across all themes.</p>
+                </span>
+            </a>
+        </div>
+    </section>
+
+    <!-- Cake Meetings and events -->
+    <section class="home-section">
+        <div class="wrap">
+            <div class="section-head">
+                <h2 class="section-title">Cake Meetings &amp; Group Events</h2>
+                <a href="cake-meetings.html" class="text-link">Full 2026–27 schedule<i class="fas fa-arrow-right" aria-hidden="true"></i></a>
+            </div>
+            <div class="event-list">
+                <article class="event-row">
+                    <span class="card-photo"><img src="images/home/event-digital-twins.jpg" alt="Dr Amirul Khan presenting at the Digital Twins Cake Meeting" loading="lazy" width="760" height="570"></span>
+                    <div class="event-body">
+                        <p class="event-date">Tuesday 3 November 2026 &middot; Research theme session</p>
+                        <h3>Digital Twins &amp; AI in WPE</h3>
+                        <p>Hosted by Dr Marco-Felipe King and Dr Amirul Khan, featuring presentations by I Wayan Arnaya, Khadija, Jiaxian, and Dr Amirul Khan on digital twins and physics-informed machine learning.</p>
+                        <a href="cake-meetings.html" class="text-link">Read the session summary</a>
+                    </div>
+                </article>
+                <article class="event-row">
+                    <span class="card-photo"><img src="images/home/event-cake-series.jpg" alt="Jiaxian presenting to the group at a WPE Cake Meeting" loading="lazy" width="760" height="570"></span>
+                    <div class="event-body">
+                        <p class="event-date">Monthly, Tuesdays 12:00–13:00 &middot; Joint academic and ECR series</p>
+                        <h3>WPE Cake Meetings, 2026–27 Series</h3>
+                        <p>Run jointly by academic and ECR staff, our monthly hybrid seminars bring WPE together for short provocations, skills workshops, and discussion. Read the November Digital Twins recap or claim an open 2027 slot.</p>
+                        <a href="cake-meetings.html" class="text-link">See the schedule</a>
+                    </div>
+                </article>
+                <article class="event-row">
+                    <span class="card-photo"><img src="images/home/event-all-hands.jpg" alt="A University of Leeds engineering building" loading="lazy" width="760" height="506"></span>
+                    <div class="event-body">
+                        <p class="event-date">10–14 May 2027 &middot; Annual flagship week</p>
+                        <h3>WPE All-Hands in Leeds Week</h3>
+                        <p>Five days bringing together our academic staff, postdocs, technical staff, and doctoral researchers for daily 11:00 AM coffees, the School PGR Conference, CDT panels, and the WPE AGM.</p>
+                        <a href="cake-meetings.html#all-hands-week" class="text-link">Plan for All-Hands Week</a>
+                    </div>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- News & Blog (cards rebuilt from data/posts.js by js/home-news.js; the markup below is the no-JS fallback) -->
+    <section class="home-section home-section--alt">
+        <div class="wrap">
+            <div class="section-head">
+                <h2 class="section-title">Latest News &amp; Blog</h2>
+                <a href="news-blog.html" class="text-link">All news and blog posts<i class="fas fa-arrow-right" aria-hidden="true"></i></a>
+            </div>
+            <div class="news-grid" id="home-news-grid">
+                <article class="news-item">
+                    <a href="news-blog/posts/cecam-launch.html" class="news-image-link">
+                        <img src="images/news-blog/cecam-launch/cecam-launch-lab.jpg" alt="Head of School Prof. Carlo Prato (left) and Prof. Cath Noakes (centre) inside the CECAM laboratory at the University of Leeds" loading="lazy" width="640" height="481">
+                    </a>
+                    <div class="news-content">
+                        <div class="news-meta">
+                            <span class="news-badge">Launch Event</span>
+                            <span class="news-date">28 November 2026</span>
+                        </div>
+                        <h3><a href="news-blog/posts/cecam-launch.html">CECAM Launches at Leeds: Opening a National Facility for Airborne Infection Research</a></h3>
+                        <p>On 18 November 2026, the University of Leeds officially launched CECAM, our EPSRC-funded walk-in Class II aerobiology chamber, bringing together researchers, industry partners, and public sector organisations.</p>
+                        <a href="news-blog/posts/cecam-launch.html" class="news-read-more">Read the post</a>
+                    </div>
+                </article>
+                <article class="news-item">
+                    <a href="news-blog/posts/cake-meeting-digital-twins.html" class="news-image-link">
+                        <img src="images/news-blog/digital-twins/khadija-presenting.jpg" alt="Khadija Al Balushi presenting her sewage-sludge Digital Twin framework at the WPE Cake Meeting" loading="lazy" width="1400" height="1050">
+                    </a>
+                    <div class="news-content">
+                        <div class="news-meta">
+                            <span class="news-badge">Cake Meeting</span>
+                            <span class="news-date">27 November 2026</span>
+                        </div>
+                        <h3><a href="news-blog/posts/cake-meeting-digital-twins.html">What a Digital Twin Actually Looks Like When It Meets Reality</a></h3>
+                        <p>Motorcycles in Bali, Bradford sewage sludge, rooted soils, and indoor airflow surrogates: four honest takes on digital twins from our November Cake Meeting, plus how to co-host in 2027.</p>
+                        <a href="news-blog/posts/cake-meeting-digital-twins.html" class="news-read-more">Read the post</a>
+                    </div>
+                </article>
+                <article class="news-item">
+                    <a href="news-blog/posts/overshoot-2026.html" class="news-image-link">
+                        <img src="images/news-blog/overshoot/kalerwe-market.jpg" alt="Fruit and vegetable waste at Kalerwe Market, Kampala" loading="lazy" width="1200" height="800">
+                    </a>
+                    <div class="news-content">
+                        <div class="news-meta">
+                            <span class="news-badge">Data</span>
+                            <span class="news-date">8 October 2026</span>
+                        </div>
+                        <h3><a href="news-blog/posts/overshoot-2026.html">Country Overshoot Days 2026</a></h3>
+                        <p>Earth Overshoot Day fell on 30 July. Qatar would reach it on 4 February, Honduras on 27 November, and thirteen countries never. All 82, on one timeline.</p>
+                        <a href="news-blog/posts/overshoot-2026.html" class="news-read-more">Read the post</a>
+                    </div>
+                </article>
+            </div>
         </div>
     </section>
 
     <!-- Partners & Collaborators -->
-    <section class="partners-section">
-        <div class="container">
-            <h2 class="section-title">Our Partners &amp; Collaborators</h2>
-            <div class="partners-carousel">
-                <div class="partner-logo">
-                    <img src="images/logo_lahri.jpg" alt="LAHRI">
-                </div>
-                <div class="partner-logo">
-                    <img src="images/logo_leeds_social_sciences_institute_logo.jpeg" alt="LSSI">
-                </div>
-                <div class="partner-logo">
-                    <img src="images/logo_LIFD.png" alt="Leeds Institute for Fluid Dynamics (LIFD)">
-                </div>
-                <div class="partner-logo">
-                    <img src="images/logo_water_at_leeds.jpeg" alt="water@leeds">
-                </div>
-                <div class="partner-logo">
-                    <img src="images/leeds_logo_black_on_white_bk.jpg" alt="University of Leeds">
-                </div>
-                <div class="partner-logo">
-                    <img src="images/hbn_landscape.png" alt="Healthy Buildings Network">
-                </div>
-                <div class="partner-logo">
-                    <img src="images/logo_bioresource_group.png" alt="BioResource Group">
-                </div>
+    <section class="home-section">
+        <div class="wrap">
+            <div class="section-head">
+                <h2 class="section-title">Partners &amp; Collaborators</h2>
             </div>
+            <ul class="logo-row">
+                <li><img src="images/logo_lahri.jpg" alt="LAHRI" loading="lazy" width="700" height="684"></li>
+                <li><img src="images/logo_leeds_social_sciences_institute_logo.jpeg" alt="Leeds Social Sciences Institute" loading="lazy" width="200" height="200"></li>
+                <li><img src="images/logo_LIFD.png" alt="Leeds Institute for Fluid Dynamics" loading="lazy" width="1772" height="1157"></li>
+                <li><img src="images/logo_water_at_leeds.jpeg" alt="water@leeds" loading="lazy" width="200" height="200"></li>
+                <li><img src="images/hbn_landscape.png" alt="Healthy Buildings Network" loading="lazy" width="1771" height="576"></li>
+                <li><img src="images/logo_bioresource_group.png" alt="BioResource Systems Research Group" loading="lazy" width="425" height="83"></li>
+            </ul>
         </div>
     </section>
 
     <!-- Latest Publications -->
-    <section class="publications-section">
-        <div class="container">
-            <h2 class="section-title">Latest Publications</h2>
-            <div class="publications-grid">
-
-                <div class="publication-card">
-                    <div class="publication-journal">
-                        <span class="journal-name">KIAT / EMISI</span>
-                        <span class="impact-factor">Technical Note</span>
-                    </div>
-                    <h3 class="publication-title">Technical Note: Methods for Measuring Sanitation Emissions and Developing City- and National-Level Estimates</h3>
-                    <p class="publication-authors">EMISI Consortium (including University of Leeds collaborators)</p>
-                    <p class="publication-date">April 2026</p>
-                    <a href="https://figshare.uts.edu.au/articles/report/Methods_for_Measuring_Sanitation_Emissions_and_Developing_City-_and_National-Level_Estimates/31697710" class="publication-link" target="_blank" rel="noopener noreferrer">
-                        View Publication <i class="fas fa-external-link-alt"></i>
-                    </a>
-                </div>
-
-                <div class="publication-card">
-                    <div class="publication-journal">
-                        <span class="journal-name">KIAT / EMISI</span>
-                        <span class="impact-factor">Report</span>
-                    </div>
-                    <h3 class="publication-title">Achieving Safely Managed Services and Climate Mitigation in the Sanitation Sector in Indonesia: Key Findings and Recommendations from the EMISI Project</h3>
-                    <p class="publication-authors">EMISI Consortium (including University of Leeds collaborators)</p>
-                    <p class="publication-date">April 2026</p>
-                    <a href="https://figshare.uts.edu.au/articles/report/Achieving_safely_managed_services_and_climate_mitigation_in_the_sanitation_sector_in_Indonesia/31895149" class="publication-link" target="_blank" rel="noopener noreferrer">
-                        View Publication <i class="fas fa-external-link-alt"></i>
-                    </a>
-                </div>
-
-                <div class="publication-card">
-                    <div class="publication-journal">
-                        <span class="journal-name">KIAT / EMISI</span>
-                        <span class="impact-factor">Policy Brief</span>
-                    </div>
-                    <h3 class="publication-title">From Evidence to Action: The Climate Mitigation Role of Indonesia’s Sanitation Sector</h3>
-                    <p class="publication-authors">EMISI Consortium (including University of Leeds collaborators)</p>
-                    <p class="publication-date">April 2026</p>
-                    <a href="https://figshare.uts.edu.au/articles/report/From_Evidence_to_Action_The_Climate_Mitigation_Role_of_Indonesia_s_Sanitation_Sector/31831159" class="publication-link" target="_blank" rel="noopener noreferrer">
-                        View Publication <i class="fas fa-external-link-alt"></i>
-                    </a>
-                </div>
-
-                <div class="publication-card">
-                    <div class="publication-journal">
-                        <span class="journal-name">PLOS Water</span>
-                        <span class="impact-factor">Journal Article</span>
-                    </div>
-                    <h3 class="publication-title">Disciplining Sanitation: Interrogating Disciplinary Narratives of Inequalities in Access to Sanitation</h3>
-                    <p class="publication-authors">Roaf, V.; Evans, B.; Goodwin, G.; Hutchings, P.</p>
-                    <p class="publication-date">February 2026</p>
-                    <a href="https://journals.plos.org/water/article?id=10.1371/journal.pwat.0000506" class="publication-link" target="_blank" rel="noopener noreferrer">
-                        View Publication <i class="fas fa-external-link-alt"></i>
-                    </a>
-                </div>
-
-                <div class="publication-card">
-                    <div class="publication-journal">
-                        <span class="journal-name">PLOS Water</span>
-                        <span class="impact-factor">Journal Article</span>
-                    </div>
-                    <h3 class="publication-title">WASHed in Stereotypes: A Rigorous Review of Water-Gender Narratives in LMICs</h3>
-                    <p class="publication-authors">Kolipaka, S.; Hutchings, P.; Mdee, A.</p>
-                    <p class="publication-date">February 2026</p>
-                    <a href="https://doi.org/10.1371/journal.pwat.0000384" class="publication-link" target="_blank" rel="noopener noreferrer">
-                        View Publication <i class="fas fa-external-link-alt"></i>
-                    </a>
-                </div>
-
-                <div class="publication-card">
-                    <div class="publication-journal">
-                        <span class="journal-name">International Journal of Hygiene and Environmental Health</span>
-                        <span class="impact-factor">Journal Article</span>
-                    </div>
-                    <h3 class="publication-title">Does Peer Learning Improve Local Government Capacity to Improve Sanitation? A Contribution Analysis in Rural Mozambique</h3>
-                    <p class="publication-authors">Myers, J.; Tembe, É.; Hutchings, P.; Bartram, J.; Evans, B.</p>
-                    <p class="publication-date">2026</p>
-                    <a href="https://doi.org/10.1016/j.ijheh.2025.114701" class="publication-link" target="_blank" rel="noopener noreferrer">
-                        View Publication <i class="fas fa-external-link-alt"></i>
-                    </a>
-                </div>
-
+    <section class="home-section home-section--alt">
+        <div class="wrap">
+            <div class="section-head">
+                <h2 class="section-title">Latest Publications</h2>
             </div>
-            <div class="publications-more">
-                <a href="research-groups.html" class="btn btn-secondary">Explore Research Themes</a>
+            <div class="pub-grid">
+                <article class="pub-card">
+                    <p class="pub-meta"><span class="pub-type">Technical Note</span><span class="pub-source">KIAT / EMISI</span></p>
+                    <h3><a href="https://figshare.uts.edu.au/articles/report/Methods_for_Measuring_Sanitation_Emissions_and_Developing_City-_and_National-Level_Estimates/31697710" target="_blank" rel="noopener noreferrer">Technical Note: Methods for Measuring Sanitation Emissions and Developing City- and National-Level Estimates<span class="visually-hidden"> (opens in a new tab)</span></a></h3>
+                    <p class="pub-authors">EMISI Consortium (including University of Leeds collaborators)</p>
+                    <p class="pub-date">April 2026</p>
+                </article>
+                <article class="pub-card">
+                    <p class="pub-meta"><span class="pub-type">Report</span><span class="pub-source">KIAT / EMISI</span></p>
+                    <h3><a href="https://figshare.uts.edu.au/articles/report/Achieving_safely_managed_services_and_climate_mitigation_in_the_sanitation_sector_in_Indonesia/31895149" target="_blank" rel="noopener noreferrer">Achieving Safely Managed Services and Climate Mitigation in the Sanitation Sector in Indonesia: Key Findings and Recommendations from the EMISI Project<span class="visually-hidden"> (opens in a new tab)</span></a></h3>
+                    <p class="pub-authors">EMISI Consortium (including University of Leeds collaborators)</p>
+                    <p class="pub-date">April 2026</p>
+                </article>
+                <article class="pub-card">
+                    <p class="pub-meta"><span class="pub-type">Policy Brief</span><span class="pub-source">KIAT / EMISI</span></p>
+                    <h3><a href="https://figshare.uts.edu.au/articles/report/From_Evidence_to_Action_The_Climate_Mitigation_Role_of_Indonesia_s_Sanitation_Sector/31831159" target="_blank" rel="noopener noreferrer">From Evidence to Action: The Climate Mitigation Role of Indonesia’s Sanitation Sector<span class="visually-hidden"> (opens in a new tab)</span></a></h3>
+                    <p class="pub-authors">EMISI Consortium (including University of Leeds collaborators)</p>
+                    <p class="pub-date">April 2026</p>
+                </article>
+                <article class="pub-card">
+                    <p class="pub-meta"><span class="pub-type">Journal Article</span><span class="pub-source">PLOS Water</span></p>
+                    <h3><a href="https://journals.plos.org/water/article?id=10.1371/journal.pwat.0000506" target="_blank" rel="noopener noreferrer">Disciplining Sanitation: Interrogating Disciplinary Narratives of Inequalities in Access to Sanitation<span class="visually-hidden"> (opens in a new tab)</span></a></h3>
+                    <p class="pub-authors">Roaf, V.; Evans, B.; Goodwin, G.; Hutchings, P.</p>
+                    <p class="pub-date">February 2026</p>
+                </article>
+                <article class="pub-card">
+                    <p class="pub-meta"><span class="pub-type">Journal Article</span><span class="pub-source">PLOS Water</span></p>
+                    <h3><a href="https://doi.org/10.1371/journal.pwat.0000384" target="_blank" rel="noopener noreferrer">WASHed in Stereotypes: A Rigorous Review of Water-Gender Narratives in LMICs<span class="visually-hidden"> (opens in a new tab)</span></a></h3>
+                    <p class="pub-authors">Kolipaka, S.; Hutchings, P.; Mdee, A.</p>
+                    <p class="pub-date">February 2026</p>
+                </article>
+                <article class="pub-card">
+                    <p class="pub-meta"><span class="pub-type">Journal Article</span><span class="pub-source">International Journal of Hygiene and Environmental Health</span></p>
+                    <h3><a href="https://doi.org/10.1016/j.ijheh.2025.114701" target="_blank" rel="noopener noreferrer">Does Peer Learning Improve Local Government Capacity to Improve Sanitation? A Contribution Analysis in Rural Mozambique<span class="visually-hidden"> (opens in a new tab)</span></a></h3>
+                    <p class="pub-authors">Myers, J.; Tembe, É.; Hutchings, P.; Bartram, J.; Evans, B.</p>
+                    <p class="pub-date">2026</p>
+                </article>
             </div>
         </div>
     </section>
+
+    <!-- Closing call to action -->
+    <section class="home-close">
+        <div class="wrap">
+            <div>
+                <h2>Study or Collaborate With WPE</h2>
+                <p>Prospective PhD researchers, research partners and visitors: tell us what you are working on and we will put you in touch with the right people.</p>
+            </div>
+            <a href="contact.html" class="btn btn-primary">Contact the group</a>
+        </div>
+    </section>
+    </main>
 
     <!-- Footer -->
     <footer>
         <div class="footer-container">
             <div class="footer-section">
                 <div class="footer-logo">
-                    <img src="images/wpe_logo_colour.png" alt="WPE Logo">
+                    <img src="images/wpe_logo_colour.png" alt="WPE Logo" loading="lazy" width="1905" height="915">
                     <h3>WPE</h3>
                 </div>
                 <p>Water, Public Health and Environmental Engineering Research Group</p>
                 <div class="logo">
-                    <img src="images/leeds_logo_white_transparent.png" alt="University of Leeds Logo" style="width:120px; height: auto;">    
+                    <img src="images/leeds_logo_white_transparent.png" alt="University of Leeds" class="logo-uni" loading="lazy" width="300" height="86">    
                 </div>
             </div>
             <div class="footer-section">
@@ -426,7 +395,7 @@
                 <h3>Contact Us</h3>
                 <p><i class="fas fa-map-marker-alt"></i> School of Civil Engineering, University of Leeds</p>
                 <p><i class="fas fa-map-marker"></i> Woodhouse Lane, LS2 9JT, Leeds, UK</p>
-                <p><i class="fas fa-envelope"></i> m.f.king@leeds.ac.uk</p>
+                <p><i class="fas fa-envelope"></i><a href="mailto:m.f.king@leeds.ac.uk">m.f.king@leeds.ac.uk</a></p>
             </div>
         </div>
         <div class="copyright">

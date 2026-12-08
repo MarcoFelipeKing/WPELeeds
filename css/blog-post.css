@@ -653,6 +653,10 @@ article.post-content .post-image .image-caption {
 @media (max-width: 780px) {
     .post-header { padding-top: 15rem; }
 }
+/* With js/nav.js the header folds to a 64px bar below 1200px. */
+@media (max-width: 1199px) {
+    .has-nav-js .post-header { padding-top: calc(var(--header-h) + 2.5rem); }
+}
 @media (max-width: 780px) {
     .post-header h1 { font-size: 1.9rem; }
 }

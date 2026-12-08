@@ -11,7 +11,7 @@ The site showcases the group's ~28 academics and >50 PhD researchers, five resea
 - **Pure static site** — HTML, CSS, vanilla JavaScript. No build step, no bundler, no framework.
 - **D3.js** (v7, loaded from CDN) for co-authorship network visualisations.
 - **Font Awesome** (v6.4, CDN) for icons.
-- **Google Fonts** — Nunito.
+- **Google Fonts** — Nunito (body, UI, headings) and Source Serif 4 (display: hero and section titles).
 - **Python scripts** in `network/` query the **Scopus API** to generate publication/grant data and co-authorship networks. These are offline data-pipeline tools, not served to the browser.
 
 ## Repository layout
@@ -65,7 +65,8 @@ The Scopus API key is embedded in the Python scripts. Do not commit a new key; t
 
 - **Navigation highlight**: each HTML page has an inline `<script>` that reads `window.location.pathname` and adds `class="active"` to the matching nav link. When adding a new page, copy this pattern.
 - **Page-specific JS**: each feature has its own file in `js/` (e.g. `js/people.js`, `js/research-groups.js`). Load via `<script src="js/foo.js" defer>` in the `<head>`.
-- **Stats counters**: `js/stats.js` uses `IntersectionObserver` + `requestAnimationFrame` to count up `.stat-number[data-count]` elements.
+- **Site menu**: `js/nav.js` is loaded in every page's `<head>` without `defer` (it must set `html.has-nav-js` before first paint). It injects the skip link and, below 1200px, a menu button that folds the nav into a full-screen menu. New pages must include it (path-relative, like `style.css`).
+- **Home page**: styles live in `css/home.css` (body class `page-home`). The hero figures are static text; there is no count-up animation.
 - **People filtering**: filter state is held in plain variables (`currentRoleFilter`, `currentGroupFilter`, `currentSearchQuery`); `applyFilters()` shows/hides `.person-card` elements by `data-role` and `data-group` attributes.
 - **D3 network** (`people.html`): force-directed graph loaded lazily after D3 CDN script injects. Researcher data and links are hardcoded arrays inside the script block.
 

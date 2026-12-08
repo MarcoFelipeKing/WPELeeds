@@ -8,3 +8,6 @@ images/people/originals/
 
 # Internal source data, not for publication
 Lab Equipment/
+
+# Design-skill working files (tasteskill)
+.taste-skill/
